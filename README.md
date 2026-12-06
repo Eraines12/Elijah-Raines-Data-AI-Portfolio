@@ -14,17 +14,17 @@
 
 🔗 **Repository:** [Meom\_Proxy\_Clock\_Project](https://github.com/Eraines12/Meom_Proxy_Clock_Project) &nbsp;|&nbsp; 👑 **Role:** Team Leader & Primary Engineer (`56` commits)
 
-* 🎯 **What It Does (In Plain English):** Evaluates digitized handwritten clock drawings across **4 visual checkpoints** (*Closed Circle*, *All 12 Numbers*, *Correct Number Position*, and *Correct Hands*) to generate a `0–4` completeness score. *(Built as an academic technical prototype—not a medical diagnostic tool.)*
-* 🧹 **Data Cleaning & Quality Audit:**
+- 🎯 **What It Does (In Plain English):** Evaluates digitized handwritten clock drawings across **4 visual checkpoints** (*Closed Circle*, *All 12 Numbers*, *Correct Number Position*, and *Correct Hands*) to generate a `0–4` completeness score. *(Built as an academic technical prototype—not a medical diagnostic tool.)*
+- 🧹 **Data Cleaning & Quality Audit:**
     - Started with `400` raw clock-drawing images (NHATS Round 14 dataset).
     - Removed **`25` records with conflicting labels** and **`12` duplicate images**, leaving **`363` verified records** (`1,452` binary labels).
     - Standardized every image (EXIF orientation fix, RGB conversion, `224×224` resizing/padding) and split cleanly into `254` Train / `54` Validation / `55` Test images (`seed=42`).
-* 📈 **Model Results (`ResNet50` — Keras / TensorFlow):**
+- 📈 **Model Results (`ResNet50` — Keras / TensorFlow):**
     - ✅ **Binary Feature Accuracy:** `79.55%` (`175 / 220` test predictions)
     - 🎯 **Within-1-Point Score Match:** `83.64%` (`46 / 55` test drawings)
     - 📏 **Exact Score Match (`0–4`):** `40.00%` (`22 / 55`) &nbsp;|&nbsp; **Mean Absolute Error:** `0.8182`
     - 🔍 **Honest Error Analysis:** Documented that the model over-predicts "pass" on open circles and has lower precision (`54.17%`) on number placement—showing why transparent reporting matters more than cherry-picking one high number.
-* 🛠️ **What I Personally Built:**
+- 🛠️ **What I Personally Built:**
     - Designed the accessible web test interface with 18+ gating.
     - Engineered the `FastAPI` + `Uvicorn` inference service, automated tests, and Netlify proxy routing.
     - Led repository organization, team coordination, and limitation documentation.
@@ -35,12 +35,12 @@
 
 🔗 **Repository:** [DataProxy](https://github.com/Eraines12/DataProxy) &nbsp;|&nbsp; 👑 **Role:** Team Leader (`ITAI 2376` — 5 Team Deliverables)
 
-* 🎯 **What It Does (In Plain English):** A multi-project applied AI portfolio where I led repository standards, pull-request reviews, and final deliverable assembly across five modules—highlighted by a **conditional diffusion model** that learns to generate clothing images from noise.
-* 🧪 **Featured Technical Build (Fashion-MNIST Diffusion Model):**
+- 🎯 **What It Does (In Plain English):** A multi-project applied AI portfolio where I led repository standards, pull-request reviews, and final deliverable assembly across five modules—highlighted by a **conditional diffusion model** that learns to generate clothing images from noise.
+- 🧪 **Featured Technical Build (Fashion-MNIST Diffusion Model):**
     - **Dataset:** `60,000` grayscale clothing images (`28×28`, `10` categories), split `80/20` into `48,000` training and `12,000` validation images.
     - **Model:** Class-conditioned U-Net (`1.6M` trainable parameters) trained in **PyTorch** on a Tesla T4 GPU (`100` diffusion steps).
     - **Training Progress:** Validation error dropped steadily from `0.1529` (Epoch 1) to `0.1145` by Epoch 10 *(documented evidence ends at Epoch 11; full 30-epoch run and final CLIP scoring remain unexecuted)*.
-* 🛠️ **What I Personally Built:**
+- 🛠️ **What I Personally Built:**
     - **Data Pipeline & Bug Diagnosis:** Built the PyTorch `DataLoader` pipeline (`80/20` split) and reverse-denoising visual checks, catching a tensor-mask shape mismatch (`Expected size 10 but got size 1`) during evaluation.
     - **Technical Research & Writing:** Authored the **Hugging Face vs. OpenAI** comparison (`1,100 → 550` clear, decision-focused words), CNN layer-structure guide, interactive activation-function demo, and final team reflections.
 
@@ -50,7 +50,7 @@
 
 🔗 **Repository:** [Elijah-Raines-AI-Applications-Portfolio](https://github.com/Eraines12/Elijah-Raines-AI-Applications-Portfolio) &nbsp;|&nbsp; ✍️ **Role:** Sole Researcher & Author (`58` commits)
 
-* 🎯 **What It Does (In Plain English):** Four clear, business-focused case studies analyzing how AI succeeds—and where it fails—in high-stakes industries:
+- 🎯 **What It Does (In Plain English):** Four clear, business-focused case studies analyzing how AI succeeds—and where it fails—in high-stakes industries:
     - 💳 **AI in Finance (PayPal Fraud Detection):** How anomaly detection flags suspicious transactions while balancing false-positive customer lockouts, training bias, and explainability.
     - 🏥 **AI in Healthcare:** Safety rules, clinical validation hurdles, and human oversight in decision-support tools.
     - 🏛️ **AI in Government:** Data accuracy standards, transparency, and public accountability.
